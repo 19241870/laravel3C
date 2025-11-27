@@ -17,7 +17,7 @@
             </div>
 
             <!-- Form -->
-            <form action="{{ route('products.update',$products->id)}}" method="POST" class="space-y-6">
+            <form action="{{ route('products.update',$products-bsi.acbsi.ac>id)}}" method="POST" class="space-y-6">
                 @csrf
                 @method('PUT')
 
@@ -26,8 +26,8 @@
                     <label for="txtnama" class="block text-sm font-medium text-gray-700 mb-2">
                         Nama Produk
                     </label>
-                    <input 
-                        type="text" 
+                    <input
+                        type="text"
                         id="txtnama"
                         name="txtnama"
                         value="{{ $products->title}}"
@@ -42,7 +42,7 @@
                     <label for="txtdeskripsi" class="block text-sm font-medium text-gray-700 mb-2">
                         Deskripsi
                     </label>
-                    <textarea 
+                    <textarea
                         id="txtdeskripsi"
                         name="txtdeskripsi"
                         rows="3"
@@ -57,8 +57,8 @@
                     <label for="txtharga" class="block text-sm font-medium text-gray-700 mb-2">
                         Harga (Rp)
                     </label>
-                    <input 
-                        type="number" 
+                    <input
+                        type="number"
                         id="txtharga"
                         name="txtharga"
                         value="{{ $products->price}}"
@@ -75,8 +75,8 @@
                     <label for="txtstok" class="block text-sm font-medium text-gray-700 mb-2">
                         Stok
                     </label>
-                    <input 
-                        type="number" 
+                    <input
+                        type="number"
                         id="txtstok"
                         name="txtstok"
                         value="{{ $products->stock}}"
@@ -89,13 +89,13 @@
 
                 <!-- Buttons -->
                 <div class="flex gap-3 pt-4">
-                    <button 
+                    <button
                         type="submit"
                         class="flex-1 bg-green-600 hover:bg-green-700 text-white font-medium py-2 px-4 rounded-lg transition duration-200 transform hover:scale-105"
                     >
                         Update
                     </button>
-                    <button 
+                    <button
                         type="reset"
                         class="flex-1 bg-gray-300 hover:bg-gray-400 text-gray-800 font-medium py-2 px-4 rounded-lg transition duration-200"
                     >
