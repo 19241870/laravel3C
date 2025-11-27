@@ -17,7 +17,7 @@
             </div>
 
             <!-- Form -->
-            <form action="{{ route('products.update',$products-bsi.acbsi.ac>id)}}" method="POST" class="space-y-6">
+            <form action="{{ route('products.update',$products->id)}}" method="POST" class="space-y-6">
                 @csrf
                 @method('PUT')
 

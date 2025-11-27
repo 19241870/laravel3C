@@ -25,8 +25,8 @@
                     <label for="txtnama" class="block text-sm font-medium text-gray-700 mb-2">
                         Nama Produk
                     </label>
-                    <input 
-                        type="text" 
+                    <input
+                        type="text"
                         id="txtnama"
                         name="txtnama"
                         placeholder="Masukkan nama produk"
@@ -40,7 +40,7 @@
                     <label for="txtdeskripsi" class="block text-sm font-medium text-gray-700 mb-2">
                         Deskripsi
                     </label>
-                    <textarea 
+                    <textarea
                         id="txtdeskripsi"
                         name="txtdeskripsi"
                         rows="3"
@@ -55,8 +55,8 @@
                     <label for="txtharga" class="block text-sm font-medium text-gray-700 mb-2">
                         Harga (Rp)
                     </label>
-                    <input 
-                        type="number" 
+                    <input
+                        type="number"
                         id="txtharga"
                         name="txtharga"
                         placeholder="0"
@@ -72,8 +72,8 @@
                     <label for="txtstok" class="block text-sm font-medium text-gray-700 mb-2">
                         Stok
                     </label>
-                    <input 
-                        type="number" 
+                    <input
+                        type="number"
                         id="txtstok"
                         name="txtstok"
                         placeholder="0"
@@ -85,13 +85,13 @@
 
                 <!-- Buttons -->
                 <div class="flex gap-3 pt-4">
-                    <button 
+                    <button
                         type="submit"
                         class="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition duration-200 transform hover:scale-105"
                     >
                         Simpan
                     </button>
-                    <button 
+                    <button
                         type="reset"
                         class="flex-1 bg-gray-300 hover:bg-gray-400 text-gray-800 font-medium py-2 px-4 rounded-lg transition duration-200"
                     >
